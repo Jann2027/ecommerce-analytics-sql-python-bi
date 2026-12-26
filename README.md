@@ -133,5 +133,4 @@ sqlcmd -S .\SQLEXPRESS -i sql/05_rfm_customer_segmentation.sql
 sqlcmd -S .\SQLEXPRESS -i sql/06_logistics_sla_impact.sql
 ```
 
----
-**Author**: Dao Viet Anh • [GitHub Portfolio](https://github.com/vietanh2005a)
+
