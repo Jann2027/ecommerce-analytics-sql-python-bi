@@ -1,4 +1,4 @@
-# 🛒 Olist E-Commerce Analytics & Business Intelligence
+# 🛒 E-Commerce Analytics & Business Intelligence
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![SQL Server](https://img.shields.io/badge/SQL_Server-T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
