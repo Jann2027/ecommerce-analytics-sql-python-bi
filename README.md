@@ -1,12 +1,5 @@
 # 🛒 E-Commerce Analytics & Business Intelligence
 
-
-
-[![Executive Overview Dashboard](docs/images/dashboard_page1_executive.png)](https://app.powerbi.com/view?r=eyJrIjoiMmJiNTMyMTUtYWI4NS00MzI2LWEzZDItOGFiNjBjYzA3YTQwIiwidCI6IjVlOGIzMjY5LTc2Y2EtNDU3Yy04NDdmLTQ0NGUzZGI5ODZhNyIsImMiOjl9)
-*Click the image to open the interactive dashboard.*
-
----
-
 ## 1. Business Context & Core Challenges
 An end-to-end analytics and business intelligence investigation of **99,441 orders** (**$15.84M Net Revenue** / **$13.59M GMV**) from **2016 to 2018** across **Olist**, Brazil's largest e-commerce marketplace, addressing three critical business bottlenecks:
 * **Growth Plateau**: Monthly order volume plateaued at **~6,500–7,200 orders/month** throughout H1 2018 following the November 2017 Black Friday peak (7,544 orders).
